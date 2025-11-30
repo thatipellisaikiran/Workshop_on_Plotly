@@ -1,0 +1,91 @@
+Hi Guys,
+
+
+My name is T.saikiran
+
+Today we will discuss  Workshop On Plotly.
+
+Linkedin : www.linkedin.com/in/thatipelli-saikiran-575334232
+
+I t is for free workshop 
+
+for fresher and Working Professional also.
+
+what is plotly
+where we use plotly
+why is application
+
+
+
+What is plotly
+
+Plotly is python libary and it i create beautiful interactive 
+visulization in python by using Plotly
+
+it helps like zoom,hover,rotates 3D graphs and even bulid dashboard.
+
+ 
+where we use plotly
+1) Business dashboard
+2) Data science projects
+3) Research and scirntific Visulization 
+4) Youtube Tutorial and Eductional demos.
+5) web applications using DASH.
+
+
+Why we use plotly.
+
+1) Interactive 
+2) very professional
+3) HTML --Easy to share on web and dashboard
+4) it support 2D,3D graphs,maps and Animated chats aslo.
+5) It is integrated with DASH to create full business dashboard.
+
+
+what is between Matplotlib and seaborn
+
+Matplotlib
+-----------
+It is python libary.
+it is fundamental plotting libary in python.
+
+like Basic is line chart,bar chat sctter plots and pie chart.
+
+Seaborn
+--------
+It is bulit on top of Matplotlib.
+It makes graph beautiful ,smooth,and statistical with less code.
+
+like basic is heatmap,violin plot,pairplot,catplot.
+
+
+It is Plotly is advanced
+
+
+Now, we will see real time example.
+now open the Google
+
+Type Google colab.
+just log in.
+
+Already we dicuss Plotly in 2D AND 3D.
+
+
+okay Guys 
+
+Thank YOU 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
